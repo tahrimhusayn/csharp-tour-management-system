@@ -1,0 +1,56 @@
+﻿@model List<TourManagementSystem.Controllers.CartItem>
+@{
+    ViewBag.Title = "Your Cart";
+}
+
+<link rel="stylesheet" href="~/Content/cart.css" />
+
+<div class="cart-container">
+    <h2>Your Cart</h2>
+
+    @if (Model == null || !Model.Any())
+    {
+        <p>Your cart is empty.</p>
+        <!-- ✅ Add this button -->
+        <a href="@Url.Action("Index", "Tours")" class="btn btn-primary">
+            Add a Tour
+        </a>
+    }
+    else
+    {
+        <table class="table table-bordered">
+            <thead>
+                <tr>
+                    <th>Tour Name</th>
+                    <th>Price</th>
+                    <th>Quantity</th>
+                    <th>Total</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var item in Model)
+                {
+                    <tr>
+                        <td>@item.Tour.TourName</td>
+                        <td>@item.Tour.Price</td>
+                        <td>@item.Quantity</td>
+                        <td>@(item.Tour.Price * item.Quantity)</td>
+                        <td>
+                            <a href="@Url.Action("Remove", "Cart", new { id = item.Tour.TourID })" class="btn btn-danger">Remove</a>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+
+        <h4>
+            <strong>Total Price:</strong>
+            @Model.Sum(i => i.Tour.Price * i.Quantity)
+        </h4>
+        <!-- ✅ Added "Add Another Tour" button here -->
+        <a href="@Url.Action("Index", "Tours")" class="btn btn-primary">Add Another Tour</a>
+        <a href="@Url.Action("ClearCart", "Cart")" class="btn btn-warning">Clear Cart</a>
+        <a href="@Url.Action("Checkout", "Cart")" class="btn btn-success">Proceed to Checkout</a>
+    }
+</div>

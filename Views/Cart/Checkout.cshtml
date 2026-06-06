@@ -1,0 +1,43 @@
+﻿@model List<TourManagementSystem.Controllers.CartItem>
+@{
+    ViewBag.Title = "Checkout";
+}
+
+<link rel="stylesheet" href="~/Content/checkout.css" />
+
+<div class="checkout-container">
+    <h2 class="checkout-title">Checkout Summary</h2>
+
+    <table class="table table-bordered">
+        <thead>
+            <tr>
+                <th>Tour Name</th>
+                <th>Price</th>
+                <th>Quantity</th>
+                <th>Subtotal</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td>@item.Tour.TourName</td>
+                    <td>@item.Tour.Price</td>
+                    <td>@item.Quantity</td>
+                    <td>@(item.Tour.Price * item.Quantity)</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+
+    <h4>
+        <strong>Total Amount:</strong>
+        @Model.Sum(i => i.Tour.Price * i.Quantity)
+    </h4>
+
+    <p class="thankyou-message">Thank you for booking with us!</p>
+
+    <div class="checkout-buttons">
+        <a href="@Url.Action("Index", "Tours")" class="btn btn-primary">Back to Tours</a>
+    </div>
+</div>

@@ -1,0 +1,122 @@
+﻿@{
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    ViewBag.Title = "Home - Tour Management";
+
+    var userName = Session["UserName"] != null ? Session["UserName"].ToString() : null;
+
+}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>@ViewBag.Title</title>
+    <link href="~/Content/bootstrap.min.css" rel="stylesheet" />
+    <link href="~/Content/site.css" rel="stylesheet" />
+    <script src="~/Scripts/jquery-3.6.0.min.js"></script>
+    <script src="~/Scripts/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+
+    <!-- Main Body -->
+    <!-- HERO SECTION -->
+    <section class="hero-section text-white text-center d-flex align-items-center justify-content-center"
+             style="background: url('@Url.Content("~/Content/Images/tourimages/main.jpg")') center/cover no-repeat; height: 80vh;">
+        <div class="hero-content p-4" style="background-color: rgba(0,0,0,0.4); border-radius: 10px;">
+            <h1 class="display-4 fw-bold">Explore the World with TraveLo</h1>
+            <p class="lead">Discover and book amazing tours easily</p>
+            <a href="#about" class="btn btn-primary btn-lg mt-3">Learn More</a>
+        </div>
+    </section>
+
+
+
+    <!-- WELCOME / QUICK ACTIONS -->
+    <section class="container py-5 text-center">
+        <h2 class="section-title mb-4 fw-bold">@(!string.IsNullOrEmpty(userName) ? $"Welcome {userName}!" : "Welcome to TraveLo!")</h2>
+        <p class="mb-4">Explore and book amazing tours with our simple system.</p>
+        <div class="row mt-4">
+            <div class="col-md-4 mb-3">
+                <div class="card hover-shadow p-4">
+                    <h5>Browse Tours</h5>
+                    <p>Find tours across different destinations with all the details you need.</p>
+                    <a class="btn btn-outline-primary" href="@Url.Action("Index", "Tours")">Browse &raquo;</a>
+                </div>
+            </div>
+            <div class="col-md-4 mb-3">
+                <div class="card hover-shadow p-4">
+                    <h5>Your Cart</h5>
+                    <p>Manage your selected tours, quantities, and view your total price.</p>
+                    <a class="btn btn-outline-primary" href="@Url.Action("ViewCart", "Cart")">View Cart &raquo;</a>
+                </div>
+            </div>
+            <div class="col-md-4 mb-3">
+                <div class="card hover-shadow p-4">
+                    <h5>Easy Booking</h5>
+                    <p>Checkout your selected tours quickly without complicated forms.</p>
+                    <a class="btn btn-outline-primary" href="@Url.Action("ViewCart", "Cart")">Checkout &raquo;</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ADVENTURES SECTION -->
+    <section id="adventures" class="py-5 bg-light">
+        <div class="container text-center">
+            <h2 class="mb-4 fw-bold">Adventures Await</h2>
+            <p class="mb-5">Embark on thrilling adventures that bring you closer to nature, challenge your limits, and create unforgettable memories.</p>
+
+            <div class="row g-4">
+                <!-- Adventure 1 -->
+                <div class="col-md-4">
+                    <div class="adventure-card">
+                        <img src="@Url.Content("~/Content/Images/tourimages/img5.jpg")" alt="Adventure 1" class="img-fluid rounded">
+                        <h5 class="mt-3">Mountain Exploration</h5>
+                    </div>
+                </div>
+
+                <!-- Adventure 2 -->
+                <div class="col-md-4">
+                    <div class="adventure-card">
+                        <img src="@Url.Content("~/Content/Images/tourimages/climbing.jpg")" alt="Adventure 2" class="img-fluid rounded">
+                        <h5 class="mt-3">Cliff Climbing</h5>
+                    </div>
+                </div>
+
+                <!-- Adventure 3 -->
+                <div class="col-md-4">
+                    <div class="adventure-card">
+                        <img src="@Url.Content("~/Content/Images/tourimages/camping2.0.jpg")" alt="Adventure 3" class="img-fluid rounded">
+                        <h5 class="mt-3">Camping Under the Sky</h5>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about">
+        <div class="container">
+            <h2 class="text-center mb-4">About TraveLo</h2>
+            <p class="text-center mb-4">TraveLo makes travel planning simple and enjoyable. We offer a wide range of tours and packages for every destination and budget. Experience seamless booking, easy payments, and personalized travel recommendations.</p>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="container py-5">
+        <h2 class="text-center mb-4">Contact Us</h2>
+        <div class="row justify-content-center">
+            <div class="col-md-6 text-center">
+                <p><strong>Email:</strong> info@travelo.com</p>
+                <p><strong>Phone:</strong> +92 300 1234567</p>
+                <p><strong>Address:</strong> 123 Travel Street, City, Country</p>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+</body>
+</html>

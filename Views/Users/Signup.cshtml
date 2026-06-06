@@ -1,0 +1,41 @@
+﻿@model TourManagementSystem.User
+@{
+    ViewBag.Title = "Signup";
+}
+
+<div class="signup-page d-flex align-items-center justify-content-center"
+     style="background: url('@Url.Content("~/Content/Images/tourimages/Km_B.jpg")') center/cover no-repeat; min-height: 80vh; position: relative;">
+    <!-- Lighter overlay -->
+    <div style="position: absolute; inset: 0; background-color: rgba(0,0,0,0.2);"></div>
+
+    <div class="signup-card shadow-hover" style="position: relative; z-index: 2;">
+        <h2 class="text-center mb-4 text-white">Create an Account</h2>
+
+        @using (Html.BeginForm("Signup", "Users", FormMethod.Post))
+        {
+            <div class="form-group mb-3 d-flex align-items-center justify-content-center">
+                @Html.TextBoxFor(m => m.FullName, new { @class = "form-control placeholder-center", placeholder = "Enter full name", autocomplete = "off" })
+            </div>
+
+            <div class="form-group mb-3 d-flex align-items-center justify-content-center">
+                @Html.TextBoxFor(m => m.Email, new { @class = "form-control placeholder-center", placeholder = "Enter email", autocomplete = "off" })
+            </div>
+
+            <div class="form-group mb-3 d-flex align-items-center justify-content-center">
+                @Html.PasswordFor(m => m.Password, new { @class = "form-control placeholder-center", placeholder = "Enter password", autocomplete = "off" })
+            </div>
+
+            <button type="submit" class="btn btn-dark btn-block mt-3 w-100">Signup</button>
+
+            <p class="text-center mt-3 text-white">
+                Already have an account?
+                <a href="@Url.Action("Login", "Users")" style="color: #ffcc00;">Login here</a>
+            </p>
+        }
+
+        @if (ViewBag.Message != null)
+        {
+            <div class="alert alert-info mt-3">@ViewBag.Message</div>
+        }
+    </div>
+</div>

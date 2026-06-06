@@ -1,0 +1,1399 @@
+﻿/* =========================
+   GENERAL STYLES
+   ========================= */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    scroll-behavior: smooth;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 600;
+}
+
+/* =========================
+   NAVBAR
+   ========================= */
+.navbar {
+    min-height: 80px;
+    padding: 0.5rem 2rem; /* more padding for spacing */
+    transition: all 0.3s ease;
+    background-color: #0b1e3b !important; /* Dark blue/black shade */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.navbar-brand {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #fff;
+    transition: color 0.3s ease;
+}
+
+    .navbar-brand:hover {
+        color: #f8f9fa;
+    }
+
+.navbar-nav {
+    gap: 1rem; /* space between navbar links */
+    display: flex;
+    align-items: center;
+}
+
+.nav-link {
+    padding: 0.5rem 1.2rem; /* more padding inside links */
+    font-size: 1.1rem;
+    color: #fff !important;
+    border-radius: 5px; /* rounded corners for hover effect */
+    transition: all 0.3s ease;
+}
+
+    .nav-link:hover {
+        color: #0b1e3b !important; /* text color on hover */
+        background-color: #ffcc00; /* richer gold highlight with soft transparency */
+        transform: translateY(-2px); /* slight lift effect */
+        box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+
+
+/* =========================
+   HERO SECTION HOVER EFFECT
+   ========================= */
+.hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 800px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+    .hero-content:hover {
+        transform: translateY(-5px) scale(1.02);
+        box-shadow: 0 15px 30px rgba(0, 0, 0, 0.25);
+    }
+
+    .hero-content h1 {
+        font-size: 3rem;
+        margin-bottom: 15px;
+        transition: color 0.3s ease;
+    }
+
+    .hero-content:hover h1 {
+        color: #ffcc00; /* Optional highlight color on hover */
+    }
+
+    .hero-content p {
+        font-size: 1.2rem;
+        margin-bottom: 20px;
+        transition: color 0.3s ease;
+    }
+
+    .hero-content:hover p {
+        color: #f8f9fa; /* Light color change for paragraph on hover */
+    }
+
+    .hero-content .btn {
+        font-size: 1.1rem;
+        padding: 10px 25px;
+        transition: background-color 0.3s ease, transform 0.3s ease;
+    }
+
+        .hero-content .btn:hover {
+            background-color: #0d2a56; /* Darker shade on hover */
+            transform: scale(1.05);
+        }
+
+
+/* =========================
+   QUICK ACTION CARDS
+   ========================= */
+.card.hover-shadow {
+    border: none;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+    background-color: #d0ebf6; /* Light sky/ocean aesthetic color */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+    .card.hover-shadow:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+    }
+
+    .card.hover-shadow .btn {
+        background-color: #0b1e3b; /* Dark blue/black shade */
+        color: #fff;
+        border: none;
+        transition: background-color 0.3s ease;
+    }
+
+        .card.hover-shadow .btn:hover {
+            background-color: #0d2a56; /* Slightly lighter shade on hover */
+            color: #fff;
+        }
+
+/* Shared styling for big section titles */
+.section-title {
+    font-size: 2.5rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+
+/* =========================
+   ABOUT SECTION
+   ========================= */
+#about {
+    background-color: #e6f2fa;
+    padding: 60px 15px;
+    border-radius: 15px;
+    margin-bottom: 50px; /* Space below About section */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+    #about:hover {
+        transform: translateY(-5px) scale(1.02);
+        box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+    }
+
+    #about h2 {
+        font-size: 2.5rem;
+        margin-bottom: 20px;
+        transition: color 0.3s ease;
+    }
+
+    #about:hover h2 {
+        color: #0b1e3b; /* Dark blue/black shade on hover */
+    }
+
+    #about p {
+        font-size: 1.1rem;
+        max-width: 800px;
+        margin: auto;
+        transition: color 0.3s ease;
+    }
+
+    #about:hover p {
+        color: #0a2a4d; /* Slight darker shade for text on hover */
+    }
+
+/* =========================
+   ADVENTURE SECTION
+   ========================= */
+
+#adventures .adventure-card {
+    overflow: hidden;
+    border-radius: 15px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background: #fff;
+    padding: 10px;
+}
+
+    #adventures .adventure-card img {
+        transition: transform 0.4s ease;
+        border-radius: 12px;
+    }
+
+    #adventures .adventure-card:hover img {
+        transform: scale(1.08);
+    }
+
+    #adventures .adventure-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    }
+
+#adventures h2 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+
+
+/* =========================
+   CONTACT SECTION
+   ========================= */
+#contact {
+    padding: 60px 15px;
+    background-color: #e6f2fa; /* Soft light blue/ocean shade */
+    border-radius: 15px;
+    margin-top: 50px; /* Space above Contact section */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+    #contact:hover {
+        transform: translateY(-5px) scale(1.01);
+        box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+    }
+
+    #contact h2 {
+        font-size: 2.5rem;
+        margin-bottom: 20px;
+        transition: color 0.3s ease;
+    }
+
+    #contact:hover h2 {
+        color: #0b1e3b; /* Dark blue/black shade on hover */
+    }
+
+    #contact p {
+        font-size: 1.1rem;
+        transition: color 0.3s ease;
+    }
+
+    #contact:hover p {
+        color: #0a2a4d; /* Slight darker shade for text on hover */
+    }
+
+    #contact form .form-control {
+        border-radius: 8px;
+        padding: 10px;
+        margin-bottom: 15px;
+        transition: box-shadow 0.3s ease, transform 0.3s ease;
+    }
+
+        #contact form .form-control:focus {
+            box-shadow: 0 5px 15px rgba(11,30,59,0.3);
+            transform: scale(1.02);
+        }
+
+    #contact form button {
+        border-radius: 8px;
+        padding: 10px 20px;
+        font-size: 1.1rem;
+        background-color: #0b1e3b; /* Dark blue/black shade */
+        color: #fff;
+        border: none;
+        transition: background-color 0.3s ease, transform 0.3s ease;
+    }
+
+        #contact form button:hover {
+            background-color: #0d2a56; /* Slightly lighter shade */
+            transform: scale(1.05);
+        }
+
+
+/* =========================
+   FOOTER
+   ========================= */
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Make sure main content pushes footer down */
+main.container {
+    flex: 1;
+}
+
+footer {
+    background-color: #0b1e3b; /* Same dark blue/black shade */
+    color: #fff;
+    padding: 25px 0;
+    font-size: 0.95rem;
+    text-align: center;
+    margin-top: auto; /* Ensures footer stays at bottom */
+    box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.15);
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+    footer a {
+        color: #fff; /* White highlight */
+        text-decoration: none;
+        transition: color 0.3s ease;
+    }
+
+        footer a:hover {
+            color: #ffd700; /* Subtle gold hover effect */
+            text-decoration: underline;
+        }
+
+    footer:hover {
+        background-color: #0d2447; /* Slightly lighter on hover */
+        transform: translateY(-2px);
+    }
+
+
+
+/* =========================
+   RESPONSIVE ADJUSTMENTS
+   ========================= */
+@media (max-width: 768px) {
+    .hero-content h1 {
+        font-size: 2rem;
+    }
+
+    .hero-content p {
+        font-size: 1rem;
+    }
+
+    .card.hover-shadow {
+        margin-bottom: 20px;
+    }
+}
+/* =========================
+   CONTACT PAGE
+   ========================= */
+.contact-page {
+    padding: 60px 15px;
+}
+
+    .contact-page .card {
+        border-radius: 12px;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+        .contact-page .card.shadow-hover {
+            box-shadow: 0 6px 15px rgba(0,0,0,0.05);
+        }
+
+            .contact-page .card.shadow-hover:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+            }
+
+    .contact-page h3,
+    .contact-page h4 {
+        color: #0a3d62; /* Dark blue shade for headings */
+    }
+
+    .contact-page a {
+        color: #0a3d62;
+        text-decoration: none;
+        transition: color 0.3s ease;
+    }
+
+        .contact-page a:hover {
+            color: #1e90ff; /* lighter blue on hover */
+            text-decoration: underline;
+        }
+    /* Fix alignment for contact info inside cards */
+    .contact-page .card {
+        text-align: left !important;
+    }
+
+    .contact-page h3,
+    .contact-page h4,
+    .contact-page address {
+        text-align: left !important;
+    }
+
+
+/ /* =========================
+   LOGIN PAGE
+   ========================= */
+.login-page {
+    min-height: 80vh;
+    background: url('~/Content/Images/tourimages/img1.jpg') center/cover no-repeat;
+    position: relative;
+}
+
+.login-page::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.5); /* overlay for readability */
+}
+
+.login-card {
+    position: relative;
+    z-index: 2;
+    background-color: rgba(255,255,255,0.1); /* slightly transparent */
+    max-width: 450px;
+    width: 100%;
+    padding: 40px;
+    text-align: left;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 10px;
+}
+
+    .login-card.shadow-hover:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 15px 30px rgba(0,0,0,0.25);
+    }
+
+    .login-card .form-control {
+        padding: 10px 15px;
+        font-size: 1rem;
+        background-color: rgba(255,255,255,0.8);
+        border: none;
+        border-radius: 5px;
+        margin-bottom: 20px;
+    }
+
+/* Placeholder centered, typed text left-aligned */
+.form-control.placeholder-center {
+    text-align: left; /* typed text */
+}
+
+    .form-control.placeholder-center::placeholder {
+        text-align: center; /* placeholder text */
+        color: #888;
+        opacity: 1;
+    }
+
+    /* Cross-browser placeholder support */
+    .form-control.placeholder-center::-webkit-input-placeholder {
+        text-align: center;
+        color: #888;
+    }
+
+    .form-control.placeholder-center::-moz-placeholder {
+        text-align: center;
+        color: #888;
+    }
+
+    .form-control.placeholder-center:-ms-input-placeholder {
+        text-align: center;
+        color: #888;
+    }
+
+    .form-control.placeholder-center:-moz-placeholder {
+        text-align: center;
+        color: #888;
+    }
+
+/* Login button - dark shade with hover effect */
+.login-card .btn-primary {
+    background-color: #0a2e4d; /* dark blue shade */
+    border-color: #0a2e4d;
+    width: 100%;
+    font-size: 1.1rem;
+    padding: 10px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    border-radius: 5px;
+}
+
+    .login-card .btn-primary:hover {
+        background-color: #1b3f6b; /* slightly lighter shade on hover */
+        transform: translateY(-2px);
+        color: #fff;
+    }
+
+/* Center the login card on page */
+.login-page .login-card-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 80vh;
+    position: relative;
+    z-index: 2;
+}
+
+
+/* =========================
+   SIGNUP PAGE
+   ========================= */
+.signup-page {
+    min-height: 80vh;
+    background: url('~/Content/Images/tourimages/Km_B.jpg') center/cover no-repeat;
+    position: relative;
+}
+
+    .signup-page::after {
+        content: '';
+        position: absolute;
+        inset: 0;
+        background-color: rgba(0, 0, 0, 0.5); /* overlay for readability */
+    }
+
+.signup-card {
+    position: relative;
+    z-index: 2;
+    background-color: rgba(255,255,255,0.1); /* slightly transparent */
+    max-width: 450px;
+    width: 100%;
+    padding: 40px;
+    text-align: left;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 10px;
+}
+
+    .signup-card.shadow-hover:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 15px 30px rgba(0,0,0,0.25);
+    }
+
+    .signup-card .form-control {
+        padding: 10px 15px;
+        font-size: 1rem;
+        background-color: rgba(255,255,255,0.8);
+        border: none;
+        border-radius: 5px;
+        margin-bottom: 20px;
+    }
+
+/* Placeholder centered, typed text left-aligned */
+.form-control.placeholder-center {
+    text-align: left; /* typed text */
+}
+
+    .form-control.placeholder-center::placeholder {
+        text-align: center; /* placeholder text */
+        color: #888;
+        opacity: 1;
+    }
+
+    /* Cross-browser placeholder support */
+    .form-control.placeholder-center::-webkit-input-placeholder {
+        text-align: center;
+        color: #888;
+    }
+
+    .form-control.placeholder-center::-moz-placeholder {
+        text-align: center;
+        color: #888;
+    }
+
+    .form-control.placeholder-center:-ms-input-placeholder {
+        text-align: center;
+        color: #888;
+    }
+
+    .form-control.placeholder-center:-moz-placeholder {
+        text-align: center;
+        color: #888;
+    }
+
+/* Signup button - dark shade with hover effect */
+.signup-card .btn-success {
+    background-color: #0a2e4d; /* dark blue shade */
+    border-color: #0a2e4d;
+    width: 100%;
+    font-size: 1.1rem;
+    padding: 10px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    border-radius: 5px;
+}
+
+    .signup-card .btn-success:hover {
+        background-color: #1b3f6b; /* slightly lighter shade on hover */
+        transform: translateY(-2px);
+        color: #fff;
+    }
+
+/* Center the signup card on page */
+.signup-page .signup-card-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 80vh;
+    position: relative;
+    z-index: 2;
+}
+
+/* =========================
+   SIGNUP PAGE RESPONSIVE
+   ========================= */
+@media (max-width: 768px) {
+    .signup-page .signup-card-wrapper {
+        padding: 20px;
+    }
+
+    .signup-card {
+        padding: 30px 20px;
+    }
+
+        .signup-card h2 {
+            font-size: 1.8rem;
+        }
+
+        .signup-card .form-control {
+            font-size: 0.95rem;
+            padding: 8px 12px;
+        }
+
+        .signup-card .btn-success {
+            font-size: 1rem;
+            padding: 8px;
+        }
+}
+
+@media (max-width: 480px) {
+    .signup-card {
+        padding: 25px 15px;
+    }
+
+        .signup-card h2 {
+            font-size: 1.6rem;
+        }
+
+        .signup-card .form-control {
+            font-size: 0.9rem;
+            padding: 7px 10px;
+        }
+
+        .signup-card .btn-success {
+            font-size: 0.95rem;
+            padding: 7px;
+        }
+}
+
+
+/* =========================
+   TOURS PAGE CARDS
+   ========================= */
+.tour-card {
+    border-radius: 12px;
+    background: linear-gradient(to bottom right, #e0f7fa, #f1f8e9); /* soft sky/ocean colors */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+    .tour-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 15px 30px rgba(0, 0, 0, 0.25);
+    }
+
+/* =========================
+   TOUR CARD BUTTONS HOVER
+   ========================= */
+.btn-hover {
+    transition: all 0.3s ease;
+}
+
+    .btn-hover:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+    }
+
+/* =========================
+   TOUR PAGE BUTTONS
+   ========================= */
+.tour-admin-btn {
+    transition: all 0.3s ease;
+}
+
+    .tour-admin-btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        color: #fff !important;
+    }
+
+/* Ensure Add to Cart and Details buttons have same height */
+.tour-action-btn {
+    height: 45px;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+    .tour-action-btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+
+.btn-success.tour-action-btn:hover {
+    background-color: #0a3d62 !important; /* Dark blue shade */
+    border-color: #0a3d62 !important;
+    color: #fff !important;
+}
+
+.btn-info.tour-action-btn:hover {
+    background-color: #17a2b8 !important; /* Slightly darker cyan */
+    border-color: #17a2b8 !important;
+    color: #fff !important;
+}
+
+
+    .tour-action-btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        background-color: #0a3d62 !important; /* Dark blue shade */
+        border-color: #0a3d62 !important;
+        color: #fff !important;
+    }
+
+    /*TOUR CARD DETAILS*/
+/* Container for the whole details section */
+.tour-details-card {
+    max-width: 700px; /* Increase overall width */
+    margin: 30px auto; /* Center the div with top/bottom spacing */
+    padding: 25px; /* Internal spacing */
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background-color: #fff; /* or slightly off-white for contrast */
+}
+
+    /* Hover effect for the entire div */
+    .tour-details-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+    }
+
+    /* Tour image styling */
+    .tour-details-card img {
+        width: 100%;
+        max-height: 300px; /* Adjust height for clarity */
+        object-fit: cover;
+        border-radius: 10px;
+        margin-bottom: 20px; /* Space between image and details */
+    }
+
+    /* Details content */
+    .tour-details-card dl {
+        text-align: center; /* Center the details */
+        margin-bottom: 20px;
+    }
+
+    /* Back to list button */
+    .tour-details-card .btn-back {
+        display: block;
+        margin: 0 auto; /* Center the button */
+        background-color: #0a3d62 !important; /* Dark blue shade */
+        color: #fff;
+        padding: 10px 25px;
+        font-size: 1rem;
+        border-radius: 8px;
+        transition: background-color 0.3s ease, transform 0.3s ease;
+    }
+
+        .tour-details-card .btn-back:hover {
+            background-color: #17a2b8 !important; /* Slightly darker cyan */
+            transform: translateY(-2px);
+            color: #fff;
+        }
+
+        /*CREATE PAGE CSS*/
+/* Main form container */
+.tour-form-container {
+    max-width: 650px;
+    margin: 40px auto;
+    background-color: #f9fafb;
+    border-radius: 15px;
+    transition: all 0.3s ease;
+}
+
+    /* Hover effect on main container */
+    .tour-form-container:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+    }
+
+/* Label and input styling */
+.form-label {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+}
+
+.form-control {
+    text-align: center;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #ced4da;
+    transition: all 0.3s ease;
+}
+
+    /* Input focus effect */
+    .form-control:focus {
+        border-color: #343a40;
+        box-shadow: 0 0 5px rgba(52, 58, 64, 0.4);
+        transform: scale(1.02);
+    }
+
+/* Button design */
+.tour-btn {
+    padding: 10px 25px;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.btn-dark.tour-btn {
+    background-color: #343a40;
+    color: #fff;
+    border: none;
+}
+
+    .btn-dark.tour-btn:hover {
+        background-color: #212529;
+        transform: translateY(-2px);
+        box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    }
+
+.btn-secondary.tour-btn {
+    background-color: #6c757d;
+    color: #fff;
+    border: none;
+}
+
+    .btn-secondary.tour-btn:hover {
+        background-color: #5a6268;
+        transform: translateY(-2px);
+        box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    }
+
+/* Center everything inside form */
+.text-center {
+    text-align: center !important;
+}
+
+
+/*EDIT PAGE CSS*/
+
+/* Main form container */
+.tour-form-container {
+    max-width: 650px;
+    margin: 40px auto;
+    background-color: #f9fafb;
+    border-radius: 15px;
+    transition: all 0.3s ease;
+}
+
+    /* Hover effect on main container */
+    .tour-form-container:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+    }
+
+/* Label and input styling */
+.form-label {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+}
+
+.form-control {
+    text-align: center;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #ced4da;
+    transition: all 0.3s ease;
+}
+
+    /* Input focus effect */
+    .form-control:focus {
+        border-color: #343a40;
+        box-shadow: 0 0 5px rgba(52, 58, 64, 0.4);
+        transform: scale(1.02);
+    }
+
+/* Button design */
+.tour-btn {
+    padding: 10px 25px;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.btn-dark.tour-btn {
+    background-color: #343a40;
+    color: #fff;
+    border: none;
+}
+
+    .btn-dark.tour-btn:hover {
+        background-color: #212529;
+        transform: translateY(-2px);
+        box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    }
+
+.btn-secondary.tour-btn {
+    background-color: #6c757d;
+    color: #fff;
+    border: none;
+}
+
+    .btn-secondary.tour-btn:hover {
+        background-color: #5a6268;
+        transform: translateY(-2px);
+        box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    }
+
+/* Center everything inside form */
+.text-center {
+    text-align: center !important;
+}
+
+/*DELETE PAGE*/
+/* Main form container */
+.tour-form-container {
+    max-width: 650px;
+    margin: 40px auto;
+    background-color: #f9fafb;
+    border-radius: 15px;
+    transition: all 0.3s ease;
+}
+
+    /* Hover effect for main container */
+    .tour-form-container:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+    }
+
+/* Tour details styling */
+dl dt, dl dd {
+    font-size: 1.05rem;
+    margin-bottom: 10px;
+}
+
+dt {
+    color: #343a40;
+}
+
+dd {
+    color: #555;
+}
+
+/* Button styling */
+.tour-btn {
+    padding: 10px 25px;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+/* Delete button */
+.btn-danger.tour-btn {
+    background-color: #dc3545;
+    color: #fff;
+    border: none;
+}
+
+    .btn-danger.tour-btn:hover {
+        background-color: #b02a37;
+        transform: translateY(-2px);
+        box-shadow: 0 4px 12px rgba(220, 53, 69, 0.3);
+    }
+
+/* Back button */
+.btn-secondary.tour-btn {
+    background-color: #6c757d;
+    color: #fff;
+    border: none;
+}
+
+    .btn-secondary.tour-btn:hover {
+        background-color: #5a6268;
+        transform: translateY(-2px);
+        box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    }
+
+/* Center everything inside form */
+.text-center {
+    text-align: center !important;
+}
+
+
+/* =========================
+   ADMIN DASHBOARD CSS
+   ========================= */
+
+/* Full height setup so footer stays at bottom */
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+/* Flex layout for vertical centering */
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Main container centered vertically and horizontally */
+.admin-dashboard-container {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Centers vertically */
+    align-items: center; /* Centers horizontally */
+    max-width: 700px;
+    margin: auto;
+    margin-top: 72px;
+    background-color: #fff;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    padding: 50px 30px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+    /* Hover effect for the whole card */
+    .admin-dashboard-container:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+    }
+
+/* Title */
+.dashboard-title {
+    color: #1f3c88;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+/* Subtitle */
+.dashboard-subtitle {
+    color: #6c757d;
+    font-size: 1.1rem;
+    margin-bottom: 40px;
+}
+
+/* Buttons container */
+.dashboard-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+/* Buttons styling */
+.btn-manage,
+.btn-logout {
+    display: inline-block;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-weight: 600;
+    color: #fff;
+    text-decoration: none;
+    transition: background-color 0.3s, transform 0.2s ease;
+}
+
+/* Manage Tours button */
+.btn-manage {
+    background-color: #1f3c88;
+}
+
+    .btn-manage:hover {
+        background-color: #162e66;
+        transform: scale(1.05);
+    }
+
+/* Logout button */
+.btn-logout {
+    background-color: #c82333;
+}
+
+    .btn-logout:hover {
+        background-color: #a71d2a;
+        transform: scale(1.05);
+    }
+
+
+/* =========================
+   Manager DASHBOARD CSS
+   ========================= */
+
+/* Full height setup */
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+/* Flex layout for vertical centering */
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Main container */
+.user-dashboard-container {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    max-width: 700px;
+    margin: auto;
+    margin-top: 72px;
+    background-color: #fff;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    padding: 50px 30px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+    .user-dashboard-container:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+    }
+
+/* Title */
+.dashboard-title {
+    color: #1f3c88;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+/* Subtitle */
+.dashboard-subtitle {
+    color: #6c757d;
+    font-size: 1.1rem;
+    margin-bottom: 40px;
+}
+
+/* Buttons container */
+.dashboard-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* Buttons styling */
+.btn-explore,
+.btn-logout {
+    display: inline-block;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-weight: 600;
+    color: #fff;
+    text-decoration: none;
+    transition: background-color 0.3s, transform 0.2s ease;
+}
+
+/* Explore Tours button */
+.btn-explore {
+    background-color: #1f3c88;
+}
+
+    .btn-explore:hover {
+        background-color: #162e66;
+        transform: scale(1.05);
+    }
+
+/* Logout button */
+.btn-logout {
+    background-color: #c82333;
+}
+
+    .btn-logout:hover {
+        background-color: #a71d2a;
+        transform: scale(1.05);
+    }
+
+
+/* =========================
+   CART PAGE STYLING (with hover effects)
+   ========================= */
+
+html, body {
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f7f9fc;
+}
+
+/* Main container */
+.cart-container {
+    max-width: 900px;
+    margin: 80px auto;
+    background-color: #fff;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    padding: 40px 30px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+    /* Hover effect for main cart box */
+    .cart-container:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+    }
+
+    /* Title */
+    .cart-container h2 {
+        color: #1f3c88;
+        font-weight: 700;
+        margin-bottom: 25px;
+    }
+
+/* Empty cart message */
+.empty-cart-message {
+    color: #6c757d;
+    font-size: 1.1rem;
+}
+
+/* Table styling */
+.table {
+    width: 100%;
+    margin-bottom: 30px;
+    border-collapse: collapse;
+}
+
+    .table th {
+        background-color: #1f3c88;
+        color: #fff;
+        text-align: center;
+        padding: 12px;
+    }
+
+    .table td {
+        padding: 12px;
+        text-align: center;
+        border-bottom: 1px solid #dee2e6;
+    }
+
+    .table tr:hover {
+        background-color: #f2f6ff;
+        transition: background-color 0.3s ease;
+    }
+
+/* Summary section */
+h4 {
+    text-align: right;
+    margin-top: 20px;
+    color: #333;
+    font-weight: 600;
+}
+
+/* Buttons container */
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-weight: 600;
+    color: #fff;
+    text-decoration: none;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+/* Button types */
+.btn-danger {
+    background-color: #c82333;
+}
+
+    .btn-danger:hover {
+        background-color: #a71d2a;
+        transform: scale(1.05);
+    }
+
+.btn-warning {
+    background-color: #ffc107;
+    color: #000;
+}
+
+    .btn-warning:hover {
+        background-color: #e0a800;
+        transform: scale(1.05);
+    }
+
+.btn-success {
+    background-color: #28a745;
+}
+
+    .btn-success:hover {
+        background-color: #218838;
+        transform: scale(1.05);
+    }
+
+
+/* =========================
+   CHECKOUT PAGE STYLING
+   ========================= */
+
+html, body {
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f7f9fc;
+}
+
+/* Main container */
+.checkout-container {
+    max-width: 900px;
+    margin: 80px auto;
+    background-color: #fff;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    padding: 40px 30px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+    /* Hover effect for main container */
+    .checkout-container:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+    }
+
+/* Title */
+.checkout-title {
+    color: #1f3c88;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+/* Table styling */
+.table {
+    width: 100%;
+    margin-bottom: 30px;
+    border-collapse: collapse;
+}
+
+    .table th {
+        background-color: #1f3c88;
+        color: #fff;
+        text-align: center;
+        padding: 12px;
+    }
+
+    .table td {
+        padding: 12px;
+        text-align: center;
+        border-bottom: 1px solid #dee2e6;
+    }
+
+    .table tr:hover {
+        background-color: #f2f6ff;
+        transition: background-color 0.3s ease;
+    }
+
+/* Total amount */
+h4 {
+    text-align: right;
+    margin-top: 20px;
+    color: #333;
+    font-weight: 600;
+}
+
+/* Thank you message */
+.thankyou-message {
+    margin-top: 20px;
+    color: #6c757d;
+    font-size: 1.1rem;
+}
+
+/* Buttons container */
+.checkout-buttons {
+    margin-top: 25px;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-weight: 600;
+    color: #fff;
+    text-decoration: none;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+/* Primary button */
+.btn-primary {
+    background-color: #1f3c88;
+}
+
+    .btn-primary:hover {
+        background-color: #162e66;
+        transform: scale(1.05);
+    }

@@ -1,0 +1,16 @@
+﻿@{
+    ViewBag.Title = "User Dashboard";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<link rel="stylesheet" href="~/Content/user.css" />
+
+<div class="user-dashboard-container">
+    <h2 class="dashboard-title">Welcome, @Session["FullName"]!</h2>
+    <p class="dashboard-subtitle">You are logged in as a <strong>@Session["Role"]</strong>.</p>
+
+    <div class="dashboard-buttons">
+        <a href="/Tours/Index" class="btn-explore">Explore Tours</a>
+        <a href="/Users/Logout" class="btn-logout">Logout</a>
+    </div>
+</div>

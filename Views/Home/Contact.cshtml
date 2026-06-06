@@ -1,0 +1,44 @@
+﻿@{
+    ViewBag.Title = "Contact Us";
+}
+
+<main aria-labelledby="title" class="contact-page">
+    <h2 id="title" class="mb-5 text-center">@ViewBag.Title</h2>
+
+    <p class="lead mb-5 text-center">
+        Have questions about our tours or need assistance? Our team is here to help you plan your perfect travel experience.
+    </p>
+
+    <div class="row g-4">
+        <!-- Left Column: Contact Info -->
+        <div class="col-md-6">
+            <div class="card p-4 h-100 shadow-hover border-0">
+                <h3 class="card-title mb-3">Head Office</h3>
+                <address>
+                    TravelTours Headquarters<br />
+                    123 Adventure Lane<br />
+                    Cityville, CV 45678<br />
+                    <abbr title="Phone">P:</abbr> +1 (555) 123-4567<br />
+                    <abbr title="Email">E:</abbr> <a href="mailto:info@traveltours.com">info@traveltours.com</a>
+                </address>
+
+                <h4 class="mt-4">Customer Support</h4>
+                <address>
+                    <strong>Booking & Reservations:</strong> <a href="mailto:booking@traveltours.com">booking@traveltours.com</a><br />
+                    <strong>General Inquiries:</strong> <a href="mailto:support@traveltours.com">support@traveltours.com</a><br />
+                    <strong>Phone:</strong> +1 (555) 987-6543
+                </address>
+            </div>
+        </div>
+
+        <!-- Right Column: Map -->
+        <div class="col-md-6">
+            <div class="card h-100 shadow-hover border-0">
+                <h3 class="card-title p-4">Visit Us</h3>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.123456789!2d-122.1234567!3d37.1234567!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x808f7e1234567890%3A0xabcdef1234567890!2sTravelTours%20Headquarters!5e0!3m2!1sen!2sus!4v1690000000000!5m2!1sen!2sus"
+                        width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </div>
+    </div>
+</main>

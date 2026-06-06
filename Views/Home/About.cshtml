@@ -1,0 +1,101 @@
+﻿@{
+    ViewBag.Title = "About Us";
+}
+
+<main class="container my-5" aria-labelledby="title">
+    <!-- Page Title -->
+    <h2 id="title" class="text-center mb-5 display-4 fw-bold">@ViewBag.Title</h2>
+
+    <!-- Intro / Lead -->
+    <p class="lead text-center mb-5">
+        Welcome to <strong>TravelTours</strong> – your trusted partner for unforgettable travel experiences!
+    </p>
+
+    <!-- Image / Collage -->
+    <div class="text-center mb-5">
+        <img src="~/Content/Images/tourimages/collage.png"
+             alt="Our Travel Collage"
+             class="img-fluid rounded shadow collage-img"
+             style="max-height:400px; object-fit:cover; transition: transform 0.3s, box-shadow 0.3s;">
+    </div>
+
+    <style>
+        /* About Section Hover */
+        .about-section:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+
+        .about-section h3 {
+            color: #0b1e3b;
+            margin-bottom: 15px;
+        }
+
+        .about-section p, .about-section li {
+            font-size: 1.1rem;
+            color: #0a2a4d;
+        }
+
+        .about-section ul li {
+            margin-bottom: 8px;
+        }
+
+        /* Collage Image Hover */
+        .collage-img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+        }
+    </style>
+
+
+
+
+    <!-- Our Mission Section -->
+    <section class="about-section p-4 mb-4 rounded shadow-sm" style="background-color:#e6f2fa; transition: transform 0.3s, box-shadow 0.3s;">
+        <h3>Our Mission</h3>
+        <p>
+            At TravelTours, our mission is to make every journey memorable. We provide curated tours, local experiences, and seamless planning to help travelers explore the world with ease and comfort.
+        </p>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="about-section p-4 mb-4 rounded shadow-sm" style="background-color:#e6f2fa; transition: transform 0.3s, box-shadow 0.3s;">
+        <h3>Why Choose Us?</h3>
+        <ul>
+            <li>Handpicked tours tailored to your interests.</li>
+            <li>Experienced guides who know every destination.</li>
+            <li>Easy online booking and 24/7 customer support.</li>
+            <li>Competitive prices without compromising quality.</li>
+        </ul>
+    </section>
+
+    <!-- Our Story Section -->
+    <section class="about-section p-4 mb-4 rounded shadow-sm" style="background-color:#e6f2fa; transition: transform 0.3s, box-shadow 0.3s;">
+        <h3>Our Story</h3>
+        <p>
+            Founded in 2020, TravelTours started with a passion for discovering hidden gems and creating authentic travel experiences. Today, we help thousands of travelers explore new destinations and make memories that last a lifetime.
+        </p>
+    </section>
+</main>
+
+<!-- Optional Inline Script for Hover Effect -->
+<style>
+    .about-section:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+    }
+
+    .about-section h3 {
+        color: #0b1e3b;
+        margin-bottom: 15px;
+    }
+
+    .about-section p, .about-section li {
+        font-size: 1.1rem;
+        color: #0a2a4d;
+    }
+
+    .about-section ul li {
+        margin-bottom: 8px;
+    }
+</style>
